@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# Ambiente virtual
+venv/
+
+# VSCode
+.vscode/
+
+# Sistema
+.DS_Store
